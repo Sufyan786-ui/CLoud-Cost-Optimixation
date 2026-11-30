@@ -32,3 +32,7 @@ data/processed/*
 Thumbs.db
 .vscode/
 .idea/
+
+# Frontend build artifacts and dependencies
+web/node_modules/
+web/dist/
